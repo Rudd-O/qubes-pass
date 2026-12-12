@@ -33,6 +33,6 @@ elif [ "$cmd" == "get" ] ; then
       exit 8
   fi
   cat "$tmp" >&2
-  exit $?
+  exit $ret
 
 fi
